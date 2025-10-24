@@ -1,0 +1,172 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Cinematic shot of a model in a sunlit field.",
+      "imageUrl": "https://images.unsplash.com/photo-1512101903502-7eb0c9022c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2RlbCUyMGZhc2hpb258ZW58MHx8fHwxNzYxMTY4MjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "model fashion"
+    },
+    {
+      "id": "product-1",
+      "description": "A sheer white blouse.",
+      "imageUrl": "https://images.unsplash.com/photo-1618248945468-e07f3e70cdf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxibG91c2UlMjB3aGl0ZXxlbnwwfHx8fDE3NjExNjgyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blouse white"
+    },
+    {
+      "id": "product-2",
+      "description": "A rose gold necklace.",
+      "imageUrl": "https://images.unsplash.com/photo-1609850928067-d45e195252d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuZWNrbGFjZSUyMGpld2Vscnl8ZW58MHx8fHwxNzYxMDU4MTI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "necklace jewelry"
+    },
+    {
+      "id": "product-3",
+      "description": "A leather handbag.",
+      "imageUrl": "https://images.unsplash.com/photo-1598099947145-e85739e7ca28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYW5kYmFnJTIwbGVhdGhlcnxlbnwwfHx8fDE3NjExNjgyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handbag leather"
+    },
+    {
+      "id": "product-4",
+      "description": "A bottle of facial serum.",
+      "imageUrl": "https://images.unsplash.com/photo-1696256016872-1526c9d0e280?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZXJ1bSUyMGJlYXV0eXxlbnwwfHx8fDE3NjEwNzE2NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serum beauty"
+    },
+    {
+      "id": "product-5",
+      "description": "A pair of stylish sunglasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1718967807877-f2e04ffc7343?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdW5nbGFzc2VzJTIwZmFzaGlvbnxlbnwwfHx8fDE3NjExMDA3NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses fashion"
+    },
+    {
+      "id": "product-6",
+      "description": "A silk scarf with floral print.",
+      "imageUrl": "https://images.unsplash.com/photo-1662624915084-061d80eec5fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzY2FyZiUyMHNpbGt8ZW58MHx8fHwxNzYxMTY4MjQ1fDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "scarf silk"
+    },
+    {
+      "id": "lookbook-1",
+      "description": "Model posing in a city street.",
+      "imageUrl": "https://images.unsplash.com/photo-1562730683-f05790d42f8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2RlbCUyMGNpdHl8ZW58MHx8fHwxNzYxMTY4MjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "model city"
+    },
+    {
+      "id": "lookbook-2",
+      "description": "Close up of textured fabric.",
+      "imageUrl": "https://images.unsplash.com/photo-1675784332655-675d1a1ddcf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYWJyaWMlMjB0ZXh0dXJlfGVufDB8fHx8MTc2MTA1MzY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fabric texture"
+    },
+    {
+      "id": "lookbook-3",
+      "description": "Lifestyle shot with coffee and accessories.",
+      "imageUrl": "https://images.unsplash.com/photo-1749351069759-6eebd65517d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhY2Nlc3NvcmllcyUyMGxpZmVzdHlsZXxlbnwwfHx8fDE3NjExNjgyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "accessories lifestyle"
+    },
+    {
+      "id": "lookbook-4",
+      "description": "Model in a natural landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1542053117186-b0e0c92c474b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2RlbCUyMG5hdHVyZXxlbnwwfHx8fDE3NjExNjgyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "model nature"
+    },
+    {
+      "id": "lifestyle-1",
+      "description": "A cozy corner for mindful mornings.",
+      "imageUrl": "https://images.unsplash.com/photo-1698944933706-8b6f1330f47e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3p5JTIwbW9ybmluZ3xlbnwwfHx8fDE3NjEyMjM3OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy morning"
+    },
+    {
+      "id": "lifestyle-2",
+      "description": "The art of tablescaping.",
+      "imageUrl": "https://images.unsplash.com/photo-1612634092588-f2f648b72cbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0YWJsZSUyMHNldHRpbmd8ZW58MHx8fHwxNzYxMTU1MjM0fDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "table setting"
+    },
+    {
+      "id": "lifestyle-3",
+      "description": "Packing essentials for a stylish getaway.",
+      "imageUrl": "https://images.unsplash.com/photo-1531938716357-224c16b5ace3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmF2ZWwlMjBlc3NlbnRpYWxzfGVufDB8fHx8MTc2MTIyMzc5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel essentials"
+    },
+    {
+      "id": "lifestyle-4",
+      "description": "Creating your signature scent.",
+      "imageUrl": "https://images.unsplash.com/photo-1709660274785-eff6978c2e77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJmdW1lJTIwY3JlYXRpb258ZW58MHx8fHwxNzYxMjIzNzk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfume creation"
+    },
+    {
+      "id": "event-1",
+      "description": "Highlights from our Spring Collection launch party.",
+      "imageUrl": "https://images.unsplash.com/photo-1662650775950-06eb4f55ecc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFzaGlvbiUyMGV2ZW50fGVufDB8fHx8MTc2MTIyMzc5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion event"
+    },
+    {
+      "id": "event-2",
+      "description": "An interactive virtual styling session with our experts.",
+      "imageUrl": "https://images.unsplash.com/photo-1737358054558-2d1d81018bb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2aXJ0dWFsJTIwd29ya3Nob3B8ZW58MHx8fHwxNzYxMjIzNzk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "virtual workshop"
+    },
+    {
+      "id": "event-3",
+      "description": "A special evening with jewelry designer, Aura.",
+      "imageUrl": "https://images.unsplash.com/photo-1637607699026-45c3f136a985?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZXNpZ25lciUyMG1lZXR8ZW58MHx8fHwxNzYxMjIzNzk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "designer meet"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Guests mingling at a fashion show.",
+      "imageUrl": "https://images.unsplash.com/photo-1543617648-16c14553d5e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYXNoaW9uJTIwc2hvd3xlbnwwfHx8fDE3NjExNjY1MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion show"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A model walks the runway.",
+      "imageUrl": "https://images.unsplash.com/photo-1685432531593-1afc8a152e5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxydW53YXklMjBtb2RlbHxlbnwwfHx8fDE3NjEyMjQxNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "runway model"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Stylish attendees posing for a photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1599458252539-2503ad89529e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYXNoaW9uJTIwZXZlbnR8ZW58MHx8fHwxNzYxMjIzNzk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion event"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Product display at our launch event.",
+      "imageUrl": "https://images.unsplash.com/photo-1711779321777-3d60a51dbf70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9kdWN0JTIwZGlzcGxheXxlbnwwfHx8fDE3NjEyMDU3MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product display"
+    },
+    {
+      "id": "gallery-5",
+      "description": "The ambiance of the event venue.",
+      "imageUrl": "https://images.unsplash.com/photo-1518890569493-668df9a00266?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZXZlbnQlMjB2ZW51ZXxlbnwwfHx8fDE3NjEyMTgyMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "event venue"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A close-up of runway fashion details.",
+      "imageUrl": "https://images.unsplash.com/photo-1625908734406-b1321cf964f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYXNoaW9uJTIwZGV0YWlsfGVufDB8fHx8MTc2MTE3MzM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion detail"
+    },
+    {
+      "id": "brand-aura-1",
+      "description": "Stunning gold necklace on a model.",
+      "imageUrl": "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnb2xkJTIwbmVja2xhY2V8ZW58MHx8fHwxNzYxMTYyNjM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold necklace"
+    },
+    {
+      "id": "brand-aura-2",
+      "description": "Elegant earrings catching the light.",
+      "imageUrl": "https://images.unsplash.com/photo-1676496219942-e52c419f4868?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlZ2FudCUyMGVhcnJpbmdzfGVufDB8fHx8MTc2MTIyNDE3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant earrings"
+    },
+    {
+      "id": "brand-aura-3",
+      "description": "A curated collection of Aura Jewels.",
+      "imageUrl": "https://images.unsplash.com/photo-1728119884911-7a32cc310ae4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqZXdlbHJ5JTIwY29sbGVjdGlvbnxlbnwwfHx8fDE3NjExOTYxOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jewelry collection"
+    },
+    {
+      "id": "brand-aura-4",
+      "description": "Behind the scenes at the Aura workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1618232527887-99eff712a8bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqZXdlbHJ5JTIwd29ya3Nob3B8ZW58MHx8fHwxNzYxMjI0MTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jewelry workshop"
+    }
+  ]
+}
